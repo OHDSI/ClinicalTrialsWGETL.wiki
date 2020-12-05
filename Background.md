@@ -15,6 +15,7 @@ This proposal is built on both OMOP CDM v6 and the Oncology extension.
 We are aware that OHDSI tools do not support OMOP CDM v6 currently, and hence provide backward compatibility with CDM v5.3.1.
 
 The following four integer fields should be added to OMOP CDM v5.3.1 in order to have a compatible data model to consume the proposals in this document.
+
 * Observation (v6 attributes)
 > * observation_event_id
 > * obs_event_field_concept_id
