@@ -38,7 +38,7 @@ In order to capture when/in what sequence during an epoch a visit occurred, we p
 
 ## Example  
 
-| Epoch | Visit| visit_source_value | visit_concept_id |
+| Epoch | Visit | visit_source_value | visit_concept_id |
 | ----- | ---- | ---- | ---- |
 | TREATMENT | WEEK 7 | TREATMENT:WEEK 7 | Scheduled visit |
 | FOLLOW-UP | FOLLOW-UP 3 | FOLLOW-UP:FOLLOW-UP 3 | Follow-up visit |
