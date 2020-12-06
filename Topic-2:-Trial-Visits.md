@@ -4,7 +4,7 @@ A clinical trial typically consists of several epochs, e.g. screening and treatm
 
 The current OMOP visit occurrence table is already largely able to capture the relevant information regarding trial visits. To distinguish a clinical trial visit from the observational kind, the visit concept is used. Currently, the visit vocabulary contains a small number of [standard concepts](https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&vocabulary=Visit&page=1&pageSize=15&query=) to use as visit_concept_id (inpatient visit, outpatient visit, home visit, etc), most of which don’t apply to the typically observed visits that would occur as part of clinical trials.  
 
-For capturing the provenance of a visit concept using the OMOP type concepts, see [Topic 6](Topic-6:-Type-Concept-IDs.md).  
+For capturing the provenance of a visit concept using the OMOP type concepts, see [Topic 6](wiki/Topic-6:-Type-Concept-IDs.md).  
 
 ## Proposed convention  
 
