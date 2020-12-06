@@ -9,7 +9,7 @@ Figure 1 shows a diagram of patient events and their corresponding concepts duri
 
 * For the two eligibility concepts, there are only general research study counterparts available: “Not eligible for participation in research study” (concept id 44811374) and “Eligible for participation in research study” (concept id 44811245). Ideally these would be trial specific.
 * Clinical trial arm randomization could potentially be captured by the observation “Clinical trial arm” (concept id 37208111).
-Novel concepts are discussed in [Topic 5]().  
+Novel concepts are discussed in [Topic 5](Topic 5: Novel Concepts.md).  
 
 _Trial enrollment_  
 
@@ -57,7 +57,7 @@ Figure 2. Trial outcomes and corresponding mappings
 
 Concepts on three patient withdrawal reasons (patient’s decision to withdraw, withdrawal because of a serious adverse event, and withdrawal decided by the investigator) are missing. Novel concepts need to be created in order to capture all trial outcome events.  
 
-Although this approach allows the capture of a person’s start and end of a trial enrollment, as well as other trial status updates, it does not provide a straightforward way to further specify the person’s treatment protocol. For a convention for arm assignment, see [Topic 4]().  
+Although this approach allows the capture of a person’s start and end of a trial enrollment, as well as other trial status updates, it does not provide a straightforward way to further specify the person’s treatment protocol. For a convention for arm assignment, see [Topic 4](Topic 4: Study Information and Arm Assignment.md).  
 
 Upon re-screening, oftentimes the patient will get a new study ID number. In OMOP, we want a person row to represent a single patient and have a way to link them to each of their study ID numbers and associated visits/data. We leave it to the discretion of the ETL implementer as to what extent to go to identify the same persons with different subject_ids.  
 
@@ -71,7 +71,7 @@ The single observation period record per person covers the timespan for which a 
 * The observation period start date will be the date when a person gave informed consent.
 * Observation period end date can be set to the last recorded date among all events for a person (concept 44814723, ‘Period while enrolled in study’).  
 
-The clinical trial epoch information is not lost. We propose to store it as part of the visit_occurrence.visit_source_value field, as described in [Topic 2]().  
+The clinical trial epoch information is not lost. We propose to store it as part of the visit_occurrence.visit_source_value field, as described in [Topic 2](Topic 2: Trial Visits.md).  
 
 ## Examples  
 
