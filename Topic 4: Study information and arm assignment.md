@@ -17,6 +17,7 @@ The idea of the COHORT and COHORT_DEFINITION tables as part of the OMOP CDM sche
 | definition_type_concept_id| 44819246 (Cohort) |
 
 Table 7. Excerpt of the cohort_definition table (in OMOP CDM v6) describing Inclusion/Exclusion criteria from the trial, with reference back to CDISC TI (Trial Inclusion) table  
+<br>
 
 | COHORT_DEFINITION field | Example Value | CDISC Origin |
 | ----------------------- | ------------- | ------------ |
@@ -26,6 +27,7 @@ Table 7. Excerpt of the cohort_definition table (in OMOP CDM v6) describing Incl
 | definition_type_concept_id | 44819246 (Cohort) |  |
 
 Table 8. Excerpt of the cohort_definition table (in OMOP CDM v6) describing the Placebo arm of a trial, with reference back to CDISC TE (Trial Element) table  
+<br>
 
 | COHORT_DEFINITION field | Example Value | CDISC Origin |
 | ----------------------- | ------------- | ------------ |
@@ -35,7 +37,8 @@ Table 8. Excerpt of the cohort_definition table (in OMOP CDM v6) describing the 
 | definition_type_concept_id | 44819246 (Cohort) |  |
 
 Table 9. Excerpt of the cohort_definition table (in OMOP CDM v6) describing the High Dose arm of a trial, with reference back to CDISC TE (Trial Element) table  
-
+<br>
+  
 | COHORT field | Example Value | CDISC Origin |
 | -------------| ------------- | ------------ |
 | cohort_definition_id | 1 (Trial Arm - Placebo) | Table.Field: TE.ELEMENT or TE.ETCD |

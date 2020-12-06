@@ -27,7 +27,8 @@ b. SDTM Drug Exposure record
 Table 14. a. Example record in the SDTM Demographics domain, containing a subject identifier (SUBJID) and a subject reference start date (RFSTDTC). b. Example record in the SDTM Drug Exposure domain, containing a subject identifier (SUBJID), treatment name (EXTRT) and study day of start of observation expressed in integer days relative to the reference date (EXSTDY)  
 
 Mapping these SDTM source data records to the OMOP CDM will lead to the following records in the drug exposure, observation and metadata tables:
-
+<br>
+  
 | Field Name             | Value |
 | ---------------------- | ----- |
 | drug_exposure_id | 255 |
@@ -36,6 +37,7 @@ Mapping these SDTM source data records to the OMOP CDM will lead to the followin
 | drug_exposure_start_date | 2019-04-22 |
 
 Table 15. Excerpt of the drug_exposure table containing a record with drug_exposure_start_date calculated from the reference date (2019-03-01 + 52 days)  
+<br>
 
 | Field Name             | Value |
 | ---------------------- | ----- |
@@ -45,6 +47,7 @@ Table 15. Excerpt of the drug_exposure table containing a record with drug_expos
 | observation_date | 2019-03-01 |
 
 Table 16. Excerpt from the observation table containing a record with a reference date for a particular patient, which in this case is a date of a consent given. The original date of consent (2019-03) has been imputed according to the recommendations above (with the first date of month)  
+<br>
 
 | Field Name             | Value |
 | ---------------------- | ----- |

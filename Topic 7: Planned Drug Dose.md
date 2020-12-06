@@ -20,6 +20,7 @@ From SDTM to drug exposure records we potentially could use the following model 
 | ECENDTC | 2019-04-22 | 2019-04-22 |
 
 Table 11. Example record for scheduled and performed doses in EC  
+<br>
 
 | Field Name             | Value |
 | ---------------------- | ----- |
@@ -32,7 +33,8 @@ Table 11. Example record for scheduled and performed doses in EC
 | drug_type_concept_id | 38000177 (Prescription written) |
 
 Table 12. Example record for a planned (scheduled) dose  
-
+<br>
+  
 | Field Name             | Value |
 | ---------------------- | ----- |
 | drug_exposure_id | 254 |
