@@ -15,11 +15,11 @@ We propose to use both oncology extensions and attributes from OMOP CDM v6.
 
 Specifically, to use the following fields to link an observation or condition to another record:
 * Observation (v6 attributes)
-> * observation_event_id
-> * obs_event_field_concept_id
+    * observation_event_id
+    * obs_event_field_concept_id
 * Measurement (oncology extension)
-> * modifier_of_event_id
-> * modifier_of_field_concept_id
+    * modifier_of_event_id
+    * modifier_of_field_concept_id
 
 The _event_id contains the primary key of the record that is to be modified (e.g. a condition_occurrence_id).  
 

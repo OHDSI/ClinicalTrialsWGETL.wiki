@@ -17,11 +17,11 @@ We are aware that OHDSI tools do not support OMOP CDM v6 currently, and hence pr
 The following four integer fields should be added to OMOP CDM v5.3.1 in order to have a compatible data model to consume the proposals in this document.
 
 * Observation (v6 attributes)
-> * observation_event_id
-> * obs_event_field_concept_id
+    * observation_event_id
+    * obs_event_field_concept_id
 * Measurement (oncology extension)
-> * modifier_of_event_id
-> * modifier_of_field_concept_id
+    * modifier_of_event_id
+    * modifier_of_field_concept_id
 
 _Future scope_  
 

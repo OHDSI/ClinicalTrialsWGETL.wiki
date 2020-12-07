@@ -12,6 +12,10 @@ Figure 1 shows a diagram of patient events and their corresponding concepts duri
 
 Novel concepts are discussed in [Topic 5](https://github.com/OHDSI/ClinicalTrialsWGETL/wiki/Topic-5:-Novel-Concepts).  
 
+## Examples  
+
+See also: [https://forums.ohdsi.org/t/omop-cdm-and-clinical-trials/2109/7](https://forums.ohdsi.org/t/omop-cdm-and-clinical-trials/2109/7)  
+
 _Trial enrollment_  
 
 Consent given
@@ -73,7 +77,3 @@ The single observation period record per person covers the timespan for which a 
 * Observation period end date can be set to the last recorded date among all events for a person (concept 44814723, ‘Period while enrolled in study’).  
 
 The clinical trial epoch information is not lost. We propose to store it as part of the visit_occurrence.visit_source_value field, as described in [Topic 2](https://github.com/OHDSI/ClinicalTrialsWGETL/wiki/Topic-2:-Trial-Visits).  
-
-## Examples  
-
-See also: [https://forums.ohdsi.org/t/omop-cdm-and-clinical-trials/2109/7](https://forums.ohdsi.org/t/omop-cdm-and-clinical-trials/2109/7)  
