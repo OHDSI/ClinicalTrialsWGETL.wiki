@@ -1,4 +1,4 @@
-Welcome to the ClinicalTrialsWGETL wiki!
+Welcome to the Clinical Trials Working Group wiki!
 
 The Clinical Trials Working Group proposes conventions for the OMOP CDM and Standardized Vocabularies to capture clinical trial specific data.
 
