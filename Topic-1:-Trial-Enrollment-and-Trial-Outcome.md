@@ -41,7 +41,7 @@ Full completion of clinical trial
 | Field Name             | Value |
 | ---------------------- | - |
 | person_id              | 1 |
-| observation_concept_id | 4042840 (Completion of clinical trial)|
+| observation_concept_id | 40482840 (Completion of clinical trial)|
 | observation_date       | 2016-05-30 |
 
 Table 2. Example of observation record excerpts indicating a person’s full trial completion  
